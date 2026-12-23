@@ -1,0 +1,20 @@
+{
+  "name": "ai-app-rescue-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "broken": "PORT=4100 FIX= node server.js",
+    "login-fixed": "PORT=4101 FIX=login node server.js",
+    "fixed": "PORT=4102 FIX=login,data,payment node server.js",
+    "test": "FIX=login,data,payment node --test test/*.test.js",
+    "test:broken": "FIX= node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "stripe": "^23.4.0"
+  }
+}
