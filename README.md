@@ -3,7 +3,7 @@
 > This is a demo I built to show how I work. It is not a client project.
 > All data is made up, and payments are simulated locally.
 
-**[Watch the 67-second walkthrough](demo.mp4)**
+**[Watch the 67-second walkthrough](https://danh02071998.github.io/ai-app-rescue-demo/)**
 
 Invoice Desk is a small app. I planted three bugs of the kind that can reach production in AI-built apps, then fixed them.
 
